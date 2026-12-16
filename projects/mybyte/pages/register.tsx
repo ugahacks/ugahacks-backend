@@ -831,16 +831,11 @@ export default function Register() {
                                 <Controller
                                   control={control}
                                   name="mlhCommunication"
-                                  rules={{
-                                    validate: (value) =>
-                                      value === true ||
-                                      "Please authorize MLH communication to proceed",
-                                  }}
                                   render={({ field: { onChange, value } }) => (
                                     <>
                                       <label className="block tracking-wide text-gray-700 text-xs font-bold mb-2">
-                                        <em>Communication from MLH: </em>
-                                        I authorize MLH + DEV to send me occasional emails about relevant events, career opportunities, and community announcements.<span className="text-red-600">*</span>
+                                        <em>Communication from MLH (optional): </em>
+                                        I authorize MLH + DEV to send me occasional emails about relevant events, career opportunities, and community announcements.
                                       </label>
                                       <label className="relative inline-flex items-center mb-4 cursor-pointer">
                                         <input
@@ -852,11 +847,6 @@ export default function Register() {
                                         <div className="w-14 h-7 bg-gray-300 rounded-full peer peer-checked:bg-primary-600 transition-colors duration-300"></div>
                                         <div className="absolute left-1 w-5 h-5 bg-white rounded-full peer-checked:left-7 transition-all duration-300"></div>
                                       </label>
-                                      {errors.mlhCommunication && (
-                                        <p className={errorStyles}>
-                                          {errors.mlhCommunication.message}
-                                        </p>
-                                      )}
                                     </>
                                   )}
                                 />
