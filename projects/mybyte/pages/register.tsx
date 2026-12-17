@@ -342,7 +342,7 @@ export default function Register() {
                                 required: "Please enter your email",
                                 pattern: {
                                   value:
-                                    /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.edu|\.edu\.tr|\.edu\.ar|\.ca|\.ac\.uk|\.ac\.kr|\.usthb\.dz)|sspu\.ac\.in)$/,
+                                    /^\w+([.-]\w+)*@(\w+([.-]\w+)*\.(edu|edu\.tr|edu\.ar|ca|ac\.uk|ac\.kr|usthb\.dz)|sspu\.ac\.in)$/,
                                   message: "Needs to be a valid school email",
                                 },
                               })}
